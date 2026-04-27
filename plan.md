@@ -158,33 +158,25 @@ After completing the initial Ruby port, a review against the original Python spe
 ### Gap 1 — Palette data missing paint material names ✅ CLOSED
 `data/palettes.json` has been rebuilt with full pigment-level detail per color: `name` (artist-grade paint name), `brand_suggestion`, `note` (application guidance), `generic_name` (pigment code, e.g. PB29), `common_name`, `color_description`, `opacity`, and `light_fastness`. Each palette also has an `id` field. The original hex-only format is replaced.
 
-### Gap 2 — `palette_tool.rb` must be updated for the new JSON shape
-**Problem:** `colors` is now an array of objects, not hex strings. The current `palette["colors"].join("  ")` will break.
-**Fix:** Add a color formatter that outputs one line per pigment:
-```
-- Payne's Grey (Daniel Smith or W&N) — Granulating base for foggy atmosphere
-```
-Include `name`, `brand_suggestion`, and `note` at minimum. Optionally surface `opacity` and `light_fastness` for the user.
+### Gap 2 — `palette_tool.rb` must be updated for the new JSON shape ✅ CLOSED
+`format_palette` added as a private method. Each color now renders as name (brand), application note, opacity, and lightfastness. Palette results are separated by `---` dividers for readability.
 
-### Gap 3 — `technique_tool.rb` not using enriched data
-**Problem:** `data/techniques.json` has been rebuilt with `steps` (numbered array), `tips` (string), and `sources` (array of book/author references). The tool currently returns only `name + medium + description`, silently dropping all enriched content.
-**Fix:** Update the output formatter in `technique_tool.rb` to include:
-- `steps` as a numbered list
-- `tips` as a "Tip:" line
-- `sources` as a "Sources:" line
+### Gap 3 — `technique_tool.rb` not using enriched data ✅ CLOSED
+`format_technique` added as a private method. Output now includes description, numbered steps, a Tip line, and a Sources line drawn from book/author references in the JSON. Results separated by `---` dividers.
 
-### Gap 4 — System prompt: proactive multi-tool chaining
-**Problem:** The spec's core "magic moment" is Claude autonomously chaining all 5 tools for a single discovery query (e.g. "something like Klimt but more contemporary and less gold-heavy"). The current `CHROMATIC_SYSTEM_PROMPT` lists tool descriptions but gives no explicit chaining instructions.
-**Fix:** Rewrite `CHROMATIC_SYSTEM_PROMPT` in `agent.rb` with explicit rules:
-- For any style/mood discovery query → chain all 5 tools unprompted
-- After `artist_discovery_tool` returns a **living** artist → always follow with `web_search_tool` to surface Instagram, website, and process videos
-- For vague style queries where artist names are unknown → use `web_search_tool` first to discover candidate names ("contemporary watercolor painters working in [style]"), then `artist_discovery_tool` to look up bios — this resolves the artist-by-style gap without adding a new tool
+### Gap 4 — System prompt: proactive multi-tool chaining ✅ CLOSED
+`CHROMATIC_SYSTEM_PROMPT` in `agent.rb` rewritten with three explicit chaining rules:
+1. **Discovery queries** → fire all 5 tools unprompted in order (art lookup → web search → artist discovery → palette → technique)
+2. **Living artist** → always follow `artist_discovery_tool` with `web_search_tool` for social/web presence
+3. **Style query without names** → use `web_search_tool` first to discover real artist names, then `artist_discovery_tool` for bios
 
-### Gap 5 — Artist discovery is lookup-by-name, not discovery-by-style
-**Problem:** `artist_discovery_tool` takes a specific artist name. The spec wants "find artists working in a style or movement" — discovery, not retrieval.
-**Fix:** No new tool needed. Solved entirely via the system prompt (Gap 4 fix): instruct Claude to use `web_search_tool` to discover names first, then pass those names to `artist_discovery_tool`. The prompt should include an example chain so Claude knows the pattern.
+### Gap 5 — Artist discovery is lookup-by-name, not discovery-by-style ✅ CLOSED
+Resolved via the Gap 4 system prompt fix. No new tool needed.
 
-### Implementation Order for Phase 6
-1. Update `palette_tool.rb` — color formatter for new JSON shape
-2. Update `technique_tool.rb` — output steps, tips, sources
-3. Rewrite `CHROMATIC_SYSTEM_PROMPT` in `agent.rb` — chaining rules + living-artist social lookup + discovery-by-style pattern
+---
+
+## Current Status
+
+All Phase 6 gaps are closed. The CLI agent is feature-complete against the original Python spec.
+
+**Next:** A separate Sinatra web app (`chromatic_web/`) will embed the agent for a browser-based chat interface. Plan to be written in that directory.

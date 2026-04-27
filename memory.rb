@@ -26,6 +26,13 @@ class SessionMemory
     @artists.empty? && @palettes.empty? && @techniques.empty? && @styles.empty?
   end
 
+  def reset!
+    @artists    = []
+    @palettes   = []
+    @techniques = []
+    @styles     = []
+  end
+
   def summary
     return "No topics explored yet in this session." if is_empty?
 
