@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "tonalist_atmospheric",
+    "keywords": ["tonalism", "atmospheric", "moody", "fog", "mist", "dark", "warm", "landscape"],
+    "name": "Tonalist Atmosphere",
+    "description": "Warm shadow palette for moody, fog-laden landscapes with quiet luminosity.",
+    "colors": [
+      {
+        "name": "Payne's Grey",
+        "brand_suggestion": "Daniel Smith or Winsor & Newton",
+        "note": "Granulating base for foggy atmosphere; mix with warm tones to avoid feeling cold.",
+        "generic_name": "PB29 + PBk6 (mixture)",
+        "common_name": "Ultramarine Blue + Carbon Black",
+        "color_description": "Blue-grey; cool shadow tone; exact hue varies by brand formulation",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — both component pigments are excellent"
+      },
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Warm undertone that bleeds beautifully into grey washes for golden-hour haze.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange; hue varies with calcination level",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Raw Umber",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Earthy mid-tone for tree lines and shadow masses; granulates nicely on rough paper.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (natural, with manganese)",
+        "color_description": "Cool yellow-brown to greenish-brown; darker and cooler than raw sienna",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Yellow Ochre",
+        "brand_suggestion": "Schmincke",
+        "note": "Subtle warmth in light areas; use diluted as a first wash to unify the palette.",
+        "generic_name": "PY43",
+        "common_name": "Natural Yellow Iron Oxide",
+        "color_description": "Yellow to golden ochre; warm, earthy yellow",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Indigo",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Deep atmospheric darks; more chromatic than black and lifts back to lavender when dry.",
+        "generic_name": "PB60 + PBk6 (mixture, most WC brands)",
+        "common_name": "Indanthrone Blue + Carbon Black",
+        "color_description": "Deep blue-black; dark blue with reddish and greenish shade variants",
+        "opacity": "Semi-opaque to opaque",
+        "light_fastness": "I (ASTM for PB60) / BWS 8;8;8 — excellent"
+      }
+    ]
+  },
+  {
+    "id": "impressionist_light",
+    "keywords": ["impressionism", "impressionist", "light", "dappled", "garden", "bright", "Monet", "Renoir"],
+    "name": "Impressionist Light",
+    "description": "Broken-color palette for capturing flickering light and vibrant outdoor scenes.",
+    "colors": [
+      {
+        "name": "Cobalt Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Clear, luminous sky blue; granulates softly for natural-looking atmosphere.",
+        "generic_name": "PB28",
+        "common_name": "Cobalt Blue (Cobalt Aluminate)",
+        "color_description": "Greenish to mid-shade blue; the quintessential sky blue",
+        "opacity": "Semi-transparent (medium staining, fair tinting strength)",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Quinacridone Magenta",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Vibrant floral and shadow passages; mixes cleanly with yellows for rich oranges.",
+        "generic_name": "PR202",
+        "common_name": "Quinacridone Crimson (DS); also PR122 Quinacridone Magenta (HO)",
+        "color_description": "Deep bluish to reddish magenta; transparent and intensely staining",
+        "opacity": "Transparent",
+        "light_fastness": "A / BWS 7-8;7;7 — excellent in oils & acrylics; very good in watercolor"
+      },
+      {
+        "name": "Hansa Yellow Light",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Transparent, sunny yellow for sunlit foliage; doesn't muddy mixed greens.",
+        "generic_name": "PY3",
+        "common_name": "Hansa Yellow 10G (Arylide Yellow)",
+        "color_description": "Cool, bright greenish-yellow; transparent and clean",
+        "opacity": "Transparent",
+        "light_fastness": "II–III (ASTM WC) — good; verify brand; some formulations fade faster"
+      },
+      {
+        "name": "Sap Green",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Natural foliage base; layer with yellow for light or blue for shadow greens.",
+        "generic_name": "PG7 + PY3 or PG36 + PY150 (mixture, varies by brand)",
+        "common_name": "Phthalocyanine Green + Hansa or Nickel Azo Yellow",
+        "color_description": "Natural mid-green; exact hue varies by brand formulation",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent when made with PG7 or PG36"
+      },
+      {
+        "name": "Permanent Rose",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Warm pinks in light passages and skin tones; mixes to violets with cobalt.",
+        "generic_name": "PV19",
+        "common_name": "Quinacridone Violet (rose shade)",
+        "color_description": "Bright reddish-violet to pink; staining with good tinting strength",
+        "opacity": "Transparent (staining)",
+        "light_fastness": "II (ASTM WC) / BWS 7-8;7;7 — very good to excellent"
+      }
+    ]
+  },
+  {
+    "id": "japanese_minimalist",
+    "keywords": ["Japanese", "minimalist", "zen", "ink", "sumi", "wabi-sabi", "sparse", "negative space"],
+    "name": "Japanese Minimalist",
+    "description": "Restrained ink-wash palette inspired by sumi-e and Japanese watercolor traditions.",
+    "colors": [
+      {
+        "name": "Lamp Black",
+        "brand_suggestion": "Holbein",
+        "note": "Warm black for ink-like washes; dilute to 10% for the palest grey hazes.",
+        "generic_name": "PBk7",
+        "common_name": "Lamp Black (Carbon, from burning oils/resins)",
+        "color_description": "Warm to neutral black; slight brown warmth compared to PBk6",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Sepia",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Aged warmth for branch work and ground passages; classic antique tone.",
+        "generic_name": "PBr7 + PBk7 (modern mixture); historically NBk3 (cuttlefish ink)",
+        "common_name": "Brown Iron Oxide + Lamp Black",
+        "color_description": "Dark warm brown; traditional antique tone",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) for modern PBr7/PBk7 hues — excellent"
+      },
+      {
+        "name": "Cerulean Blue",
+        "brand_suggestion": "Daniel Smith",
+        "note": "A single note of sky; reserve for the smallest, most deliberate passages.",
+        "generic_name": "PB35",
+        "common_name": "Cerulean Blue (Cobalt Tin Oxide)",
+        "color_description": "Light mid to greenish blue with a grayish cast; granulating",
+        "opacity": "Transparent (lightly staining, weak tinting strength)",
+        "light_fastness": "I (NR by ASTM, but BWS 8;8;8) — excellent"
+      },
+      {
+        "name": "Raw Sienna",
+        "brand_suggestion": "Schmincke",
+        "note": "Delicate warm glow for autumn foliage or stone textures.",
+        "generic_name": "PBr7 (light form) or PY43",
+        "common_name": "Brown Iron Oxide (lighter/yellower form) or Natural Yellow Iron Oxide",
+        "color_description": "Warm golden-brown; lighter and more transparent than burnt sienna",
+        "opacity": "Transparent to semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      }
+    ]
+  },
+  {
+    "id": "pacific_northwest",
+    "keywords": ["Pacific Northwest", "forest", "evergreen", "rain", "coastal", "grey-green", "muted"],
+    "name": "Pacific Northwest",
+    "description": "Cool, saturated greens and greys for rain-soaked forests and coastal fog.",
+    "colors": [
+      {
+        "name": "Hooker's Green",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Deep forest green; layer heavily for old-growth shadow or dilute for moss.",
+        "generic_name": "PG7 + PY150 or PG7 + PY3 (mixture, varies by brand)",
+        "common_name": "Phthalocyanine Green + Nickel Azo Yellow or Hansa Yellow",
+        "color_description": "Deep, rich forest green; exact hue varies by brand formulation",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent when made with PG7"
+      },
+      {
+        "name": "Payne's Grey",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Omnipresent Pacific Northwest sky; mix into every color for atmospheric unity.",
+        "generic_name": "PB29 + PBk6 (mixture)",
+        "common_name": "Ultramarine Blue + Carbon Black",
+        "color_description": "Blue-grey; cool shadow tone; varies by brand",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Viridian",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Cool, transparent green for lichen and fern; granulates on rough paper.",
+        "generic_name": "PG18",
+        "common_name": "Viridian (Hydrated Chromium Oxide / Guignet's Green)",
+        "color_description": "Cool, transparent blue-green; slightly muted and crystalline",
+        "opacity": "Transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Burnt Umber",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Wet bark and soil after rain; use in shadows beneath dense canopy.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined with higher MnO2)",
+        "color_description": "Dark warm brown; cooler and darker than burnt sienna",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Prussian Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Deep cold darks in water reflections and overcast skies.",
+        "generic_name": "PB27",
+        "common_name": "Prussian Blue (Berlin Blue / Milori Blue)",
+        "color_description": "Deep blue with greenish undertone; highly staining",
+        "opacity": "Semi-opaque (staining, good tinting strength)",
+        "light_fastness": "I (ASTM oil, acryl. & WC) / BWS 7-8;5-6;3-4 — excellent but variable"
+      }
+    ]
+  },
+  {
+    "id": "expressionist_bold",
+    "keywords": ["expressionism", "expressionist", "bold", "raw", "emotional", "Kirchner", "Nolde", "Klimt"],
+    "name": "Expressionist Bold",
+    "description": "High-intensity palette for emotional, gestural work with strong color contrasts.",
+    "colors": [
+      {
+        "name": "Cadmium Red Medium",
+        "brand_suggestion": "Holbein",
+        "note": "Opaque, fiery red; use neat in gouache for maximum punch.",
+        "generic_name": "PR108",
+        "common_name": "Cadmium Red (Cadmium Sulfoselenide)",
+        "color_description": "Warm orange-red to deep red; opaque and intense",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Ultramarine Blue",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Deep, slightly warm blue for vibrating contrast against reds and oranges.",
+        "generic_name": "PB29",
+        "common_name": "Ultramarine Blue (French Ultramarine / Synthetic Lapis)",
+        "color_description": "Warm, reddish blue; granulating, with violet bias",
+        "opacity": "Transparent (granulating)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Cadmium Yellow",
+        "brand_suggestion": "Holbein",
+        "note": "Saturated warm yellow; pairs with red for blazing expressionist passages.",
+        "generic_name": "PY35",
+        "common_name": "Cadmium Yellow (Cadmium Sulfide)",
+        "color_description": "Warm yellow to yellow-orange; opaque and intense",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Dioxazine Violet",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Powerful shadow darks and psychological weight; granulates into moody pools.",
+        "generic_name": "PV23",
+        "common_name": "Dioxazine Violet (Carbazole Dioxazine / Carbazole Violet)",
+        "color_description": "Very deep blue-violet; extremely staining with excellent tinting strength",
+        "opacity": "Semi-transparent to semi-opaque (very staining)",
+        "light_fastness": "II (ASTM WC) / BWS 8;7-8;7-8 — very good to excellent; use RS (red shade) for best WC results"
+      },
+      {
+        "name": "Titanium White (gouache)",
+        "brand_suggestion": "Holbein or Schmincke",
+        "note": "For opaque highlights and mixed tints; essential in gouache work.",
+        "generic_name": "PW6",
+        "common_name": "Titanium White (Titanium Dioxide)",
+        "color_description": "Brilliant, neutral white; highest opacity of all whites",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "jewel_toned",
+    "keywords": ["jewel", "rich", "saturated", "Byzantine", "stained glass", "Klimt", "gold", "deep"],
+    "name": "Jewel Tones",
+    "description": "Luminous, gem-like palette of deep saturated hues with golden accents.",
+    "colors": [
+      {
+        "name": "Phthalo Blue (Green Shade)",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Intense, transparent sapphire; staining — use deliberately as it overpowers mixes.",
+        "generic_name": "PB15:3",
+        "common_name": "Phthalocyanine Blue BGS (Copper Phthalocyanine, beta crystal)",
+        "color_description": "Bright, intense blue-green; more green-leaning than the red shade",
+        "opacity": "Transparent (very staining, very strong tinting)",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Quinacridone Violet",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Rich amethyst; glazes beautifully over blues for deep shadow passages.",
+        "generic_name": "PV19",
+        "common_name": "Quinacridone Violet",
+        "color_description": "Bright to deep blueish to reddish violet; staining with good tinting strength",
+        "opacity": "Transparent (staining)",
+        "light_fastness": "II (ASTM WC) / BWS 7-8;7;7 — very good to excellent"
+      },
+      {
+        "name": "Winsor Emerald",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Clear gem green; use transparently over dry layers for maximum luminosity.",
+        "generic_name": "PG18",
+        "common_name": "Viridian (Hydrated Chromium Oxide / Guignet's Green)",
+        "color_description": "Cool, transparent blue-green; clear and jewel-like in thin washes",
+        "opacity": "Transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Quinacridone Gold",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Warm, transparent gold tone that reads as liquid gilding in thin washes.",
+        "generic_name": "PO49",
+        "common_name": "Quinacridone Gold (Quinacridone-Quinacridinequinone mixed crystal)",
+        "color_description": "Transparent golden orange-yellow; warm and luminous",
+        "opacity": "Transparent",
+        "light_fastness": "A (excellent) — excellent"
+      },
+      {
+        "name": "Alizarin Crimson",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Deep ruby red; mixes with violet for garnet darks.",
+        "generic_name": "PR83",
+        "common_name": "Alizarin Crimson (Alizarin Madder / Synthetic Madder Lake)",
+        "color_description": "Deep bluish red; transparent and staining",
+        "opacity": "Transparent",
+        "light_fastness": "III–IV (ASTM WC) — poor to fair; consider PR206 or PR177 as more lightfast alternatives"
+      }
+    ]
+  },
+  {
+    "id": "muted_earthy",
+    "keywords": ["muted", "earthy", "natural", "neutral", "historical", "ochre", "terracotta", "subtle"],
+    "name": "Muted Earth",
+    "description": "Quiet, naturalistic earth palette drawn from mineral pigments and historical palettes.",
+    "colors": [
+      {
+        "name": "Yellow Ochre",
+        "brand_suggestion": "Schmincke",
+        "note": "Warm, opaque earth yellow; the backbone of many historical palettes.",
+        "generic_name": "PY43",
+        "common_name": "Natural Yellow Iron Oxide",
+        "color_description": "Yellow to golden ochre; warm, earthy yellow",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Terracotta warmth; mix with Payne's Grey for sophisticated neutrals.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Raw Umber",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Cool, slightly greenish earth brown for shadow and grounding passages.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (natural, with manganese)",
+        "color_description": "Cool yellow-brown to greenish-brown; darker than raw sienna",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Terre Verte",
+        "brand_suggestion": "Williamsburg or Schmincke",
+        "note": "Pale, muted sage green; rarely used neat but invaluable as an underpainting tone.",
+        "generic_name": "PG23",
+        "common_name": "Green Earth (Celadonite / Glauconite)",
+        "color_description": "Muted grey-green to olive; transparency varies by source mineral",
+        "opacity": "Transparent to semi-transparent (varies by source)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Venetian Red",
+        "brand_suggestion": "Holbein",
+        "note": "Warm brick red; opaque and earthy, excellent in gouache for texture.",
+        "generic_name": "PR101",
+        "common_name": "Synthetic Iron Oxide Red (Mars Red / Venetian Red)",
+        "color_description": "Warm brick red to brownish-red; opaque and earthy",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "abstract_lyrical",
+    "keywords": ["abstract", "lyrical", "gestural", "mark-making", "Rothko", "Frankenthaler", "color field"],
+    "name": "Lyrical Abstract",
+    "description": "Open, intuitive palette for gestural and color-field-inspired abstraction.",
+    "colors": [
+      {
+        "name": "Phthalo Green (Blue Shade)",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Intense, staining green for dominant color fields; dilute heavily for veils.",
+        "generic_name": "PG7",
+        "common_name": "Phthalocyanine Green BS (Chlorinated Copper Phthalocyanine)",
+        "color_description": "Intense blue-green; one of the most powerful pigments available",
+        "opacity": "Transparent (very staining, extremely strong tinting strength)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Quinacridone Magenta",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Vivid, transparent; bleeds into wet fields in uncontrollable, beautiful ways.",
+        "generic_name": "PR202",
+        "common_name": "Quinacridone Crimson (DS); PR122 Quinacridone Magenta (HO)",
+        "color_description": "Deep bluish to reddish magenta; transparent and intensely staining",
+        "opacity": "Transparent",
+        "light_fastness": "A / BWS 7-8;7;7 — excellent in oils & acrylics; very good in watercolor"
+      },
+      {
+        "name": "Cobalt Teal",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Granulating turquoise that creates organic texture in wet-on-wet passages.",
+        "generic_name": "PG50",
+        "common_name": "Cobalt Titanate Green (Cobalt Titanate Green Spinel)",
+        "color_description": "Greenish teal blue; granulating with moderate tinting strength",
+        "opacity": "Semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Transparent Orange",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Warm glowing counterpoint; use for energetic tension against cool fields.",
+        "generic_name": "PO71",
+        "common_name": "Pyrrole Orange (DPP Orange)",
+        "color_description": "Warm, bright transparent orange",
+        "opacity": "Transparent",
+        "light_fastness": "A (excellent) — excellent"
+      },
+      {
+        "name": "Neutral Tint",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Quiet the palette without muddying; brings harmony across saturated passages.",
+        "generic_name": "PB29 + PBk6 + PV19 (mixture, varies by brand)",
+        "common_name": "Ultramarine Blue + Carbon Black + Quinacridone Violet",
+        "color_description": "Cool dark grey-blue; a transparent, neutralizing mixer",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent for all component pigments"
+      }
+    ]
+  },
+  {
+    "id": "nordic_winter",
+    "keywords": ["Nordic", "Scandinavian", "winter", "snow", "cold", "pale", "ice", "northern"],
+    "name": "Nordic Winter",
+    "description": "Pale, cool palette of blue-greys and icy whites for northern light and winter landscapes.",
+    "colors": [
+      {
+        "name": "Cerulean Blue",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Granulating sky blue; beautiful in pale washes for winter atmosphere.",
+        "generic_name": "PB35",
+        "common_name": "Cerulean Blue (Cobalt Tin Oxide)",
+        "color_description": "Light mid to greenish blue with a grayish cast; naturally granulating",
+        "opacity": "Transparent (lightly staining, weak tinting strength)",
+        "light_fastness": "I (NR by ASTM, but BWS 8;8;8) — excellent"
+      },
+      {
+        "name": "Ultramarine Violet",
+        "brand_suggestion": "Schmincke",
+        "note": "Shadow tone in snow; mix with white gouache for cool lavender snow shadows.",
+        "generic_name": "PV15",
+        "common_name": "Ultramarine Violet (Sodium Aluminium Sulfosilicate)",
+        "color_description": "Blue-shade to mid-shade, pinkish to violet; hue varies by component ratios",
+        "opacity": "Semi-transparent (staining, low tinting strength)",
+        "light_fastness": "I (ASTM oil, acryl. & WC) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Payne's Grey",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Overcast sky base; mix into all colors for tonal unity.",
+        "generic_name": "PB29 + PBk6 (mixture)",
+        "common_name": "Ultramarine Blue + Carbon Black",
+        "color_description": "Blue-grey; cool shadow tone; varies by brand",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Chinese White (gouache)",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Softer than titanium; excellent for misted backgrounds and snow highlights.",
+        "generic_name": "PW4",
+        "common_name": "Zinc Oxide White (Zinc White / Orr's Zinc White)",
+        "color_description": "Soft, cool white; semi-transparent in thin layers, more opaque when thick",
+        "opacity": "Semi-transparent to opaque (varies with dilution)",
+        "light_fastness": "I (NR by ASTM) — excellent"
+      },
+      {
+        "name": "Indanthrone Blue",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Granulating deep blue for icy water and frozen shadow passages.",
+        "generic_name": "PB60",
+        "common_name": "Indanthrone Blue (C.I. Vat Blue 4)",
+        "color_description": "Dark blue; comes in reddish and greenish shade versions",
+        "opacity": "Semi-opaque to opaque",
+        "light_fastness": "I (ASTM oil & acryl.) / BWS 8;8;8 — excellent; very good in most WC brands"
+      }
+    ]
+  },
+  {
+    "id": "sunset_warm",
+    "keywords": ["sunset", "golden hour", "warm", "dusk", "orange", "glow", "Turner", "luminous"],
+    "name": "Golden Hour Sunset",
+    "description": "Warm, glowing palette for Turner-esque sunsets and luminous dusk skies.",
+    "colors": [
+      {
+        "name": "Cadmium Orange",
+        "brand_suggestion": "Holbein",
+        "note": "Blazing horizon color; opaque and strong — use diluted for glowing washes.",
+        "generic_name": "PO20",
+        "common_name": "Cadmium Orange (Cadmium Sulfoselenide)",
+        "color_description": "Bright, warm orange; opaque and saturated",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Quinacridone Gold",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Transparent gold for warm light zones; glazes beautifully.",
+        "generic_name": "PO49",
+        "common_name": "Quinacridone Gold (Quinacridone-Quinacridinequinone mixed crystal)",
+        "color_description": "Transparent golden orange-yellow; warm and luminous",
+        "opacity": "Transparent",
+        "light_fastness": "A (excellent) — excellent"
+      },
+      {
+        "name": "Permanent Rose",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "High-key pink in upper sky; bleeds into orange for natural gradient.",
+        "generic_name": "PV19",
+        "common_name": "Quinacridone Violet (rose shade)",
+        "color_description": "Bright reddish-violet to pink; staining",
+        "opacity": "Transparent (staining)",
+        "light_fastness": "II (ASTM WC) / BWS 7-8;7;7 — very good to excellent"
+      },
+      {
+        "name": "Cobalt Violet",
+        "brand_suggestion": "Schmincke",
+        "note": "Evening violet in zenith sky; granulates and separates for organic texture.",
+        "generic_name": "PV14",
+        "common_name": "Cobalt Violet (Cobaltous Phosphate)",
+        "color_description": "Light reddish to deep dark blue-violet; granulating",
+        "opacity": "Transparent",
+        "light_fastness": "I (ASTM oil & WC) — excellent; low tinting strength"
+      },
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Rich, warm darks in silhouetted landforms; anchors the composition.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      }
+    ]
+  },
+  {
+    "id": "urban_grey",
+    "keywords": ["urban", "city", "street", "grey", "concrete", "architecture", "industrial", "Hopper"],
+    "name": "Urban Grey",
+    "description": "Restrained urban palette for architectural subjects and city scenes with quiet dignity.",
+    "colors": [
+      {
+        "name": "Payne's Grey",
+        "brand_suggestion": "Daniel Smith",
+        "note": "The essential urban tone; mix into every color to unify the street palette.",
+        "generic_name": "PB29 + PBk6 (mixture)",
+        "common_name": "Ultramarine Blue + Carbon Black",
+        "color_description": "Blue-grey; cool shadow tone; varies by brand",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Raw Umber",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Weathered brick and aged stone; warm contrast to cool grey passages.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (natural, with manganese)",
+        "color_description": "Cool yellow-brown to greenish-brown",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Cerulean Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Glimpse of sky between buildings; pale and hazy.",
+        "generic_name": "PB35",
+        "common_name": "Cerulean Blue (Cobalt Tin Oxide)",
+        "color_description": "Light mid to greenish blue with a grayish cast",
+        "opacity": "Transparent (lightly staining, weak tinting)",
+        "light_fastness": "I (NR by ASTM, BWS 8;8;8) — excellent"
+      },
+      {
+        "name": "Yellow Ochre",
+        "brand_suggestion": "Schmincke",
+        "note": "Artificial light warmth in windows and streetlit passages.",
+        "generic_name": "PY43",
+        "common_name": "Natural Yellow Iron Oxide",
+        "color_description": "Yellow to golden ochre; warm, earthy yellow",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Lamp Black",
+        "brand_suggestion": "Holbein",
+        "note": "Deep shadow passages in doorways and alleys; use sparingly.",
+        "generic_name": "PBk7",
+        "common_name": "Lamp Black (Carbon, from burning oils/resins)",
+        "color_description": "Warm to neutral black",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "floral_botanical",
+    "keywords": ["floral", "botanical", "flower", "garden", "bloom", "delicate", "Redoute"],
+    "name": "Floral Botanical",
+    "description": "Delicate, transparent palette for botanical illustration and floral still life.",
+    "colors": [
+      {
+        "name": "Permanent Rose",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Clean, transparent pink; essential for petals — layers without muddying.",
+        "generic_name": "PV19",
+        "common_name": "Quinacridone Violet (rose shade)",
+        "color_description": "Bright reddish-violet to pink; staining",
+        "opacity": "Transparent (staining)",
+        "light_fastness": "II (ASTM WC) / BWS 7-8;7;7 — very good to excellent"
+      },
+      {
+        "name": "Lavender (Ultramarine + Rose mix)",
+        "brand_suggestion": "Holbein or mixed",
+        "note": "Delicate petal shadows; test ratios on scrap paper first.",
+        "generic_name": "PB29 + PV19 (mixture)",
+        "common_name": "Ultramarine Blue + Quinacridone Violet (rose)",
+        "color_description": "Soft blue-violet to lavender; adjust ratio to taste",
+        "opacity": "Transparent",
+        "light_fastness": "I–II (ASTM) — excellent for PB29; very good for PV19 in WC"
+      },
+      {
+        "name": "Hansa Yellow Light",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Pollen and stamen color; brightly transparent.",
+        "generic_name": "PY3",
+        "common_name": "Hansa Yellow 10G (Arylide Yellow)",
+        "color_description": "Cool, bright greenish-yellow; transparent",
+        "opacity": "Transparent",
+        "light_fastness": "II–III (ASTM WC) — good; verify brand"
+      },
+      {
+        "name": "Sap Green",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Fresh leaf and stem; vary the dilution for light and shadow greens.",
+        "generic_name": "PG7 + PY3 or PG36 + PY150 (mixture, varies by brand)",
+        "common_name": "Phthalocyanine Green + Hansa or Nickel Azo Yellow",
+        "color_description": "Natural mid-green; exact hue varies by brand",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Quinacridone Coral",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Warm salmon and peach tones in late-season blooms.",
+        "generic_name": "PR209",
+        "common_name": "Quinacridone Red (Quinacridone Coral — DS name)",
+        "color_description": "Warm pinkish-red to coral; transparent and luminous",
+        "opacity": "Transparent",
+        "light_fastness": "A (excellent) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "desert_arid",
+    "keywords": ["desert", "arid", "southwest", "warm", "dry", "terracotta", "canyon", "O'Keeffe"],
+    "name": "Desert Heat",
+    "description": "Sun-baked palette of terracottas and warm siennas for desert and canyon landscapes.",
+    "colors": [
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Canyon wall warmth; the dominant tone of this palette.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Yellow Ochre",
+        "brand_suggestion": "Schmincke",
+        "note": "Bleached rock face and dry grass; lightened with water for pale sky earth.",
+        "generic_name": "PY43",
+        "common_name": "Natural Yellow Iron Oxide",
+        "color_description": "Yellow to golden ochre; warm, earthy yellow",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Venetian Red",
+        "brand_suggestion": "Holbein",
+        "note": "Terracotta depths in shadows and rock formations.",
+        "generic_name": "PR101",
+        "common_name": "Synthetic Iron Oxide Red (Mars Red / Venetian Red)",
+        "color_description": "Warm brick red to brownish-red; opaque and earthy",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Ultramarine Blue",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Pure desert sky contrast; vibrates against warm earth tones.",
+        "generic_name": "PB29",
+        "common_name": "Ultramarine Blue (French Ultramarine / Synthetic Lapis)",
+        "color_description": "Warm, reddish blue; granulating, with violet bias",
+        "opacity": "Transparent (granulating)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Raw Umber",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Cooler shadow darks in rock crevices and mesa bases.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (natural, with manganese)",
+        "color_description": "Cool yellow-brown to greenish-brown",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      }
+    ]
+  },
+  {
+    "id": "seascape_coastal",
+    "keywords": ["sea", "ocean", "coastal", "waves", "marine", "seascape", "nautical", "water"],
+    "name": "Coastal Seascape",
+    "description": "Fluid, transparent palette for sea and coastal subjects with shifting light on water.",
+    "colors": [
+      {
+        "name": "Phthalo Blue (Green Shade)",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Deep ocean blue-green; staining so use cautiously — a little goes far.",
+        "generic_name": "PB15:3",
+        "common_name": "Phthalocyanine Blue BGS (Copper Phthalocyanine, beta crystal)",
+        "color_description": "Bright, intense blue-green; extremely staining",
+        "opacity": "Transparent (very staining, very strong tinting)",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Cerulean Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Shallow water and summer sky; granulates beautifully for sparkle.",
+        "generic_name": "PB35",
+        "common_name": "Cerulean Blue (Cobalt Tin Oxide)",
+        "color_description": "Light mid to greenish blue with a grayish cast; naturally granulating",
+        "opacity": "Transparent (lightly staining, weak tinting)",
+        "light_fastness": "I (NR by ASTM, BWS 8;8;8) — excellent"
+      },
+      {
+        "name": "Viridian",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Transparent wave crests and shallow tidal pools.",
+        "generic_name": "PG18",
+        "common_name": "Viridian (Hydrated Chromium Oxide / Guignet's Green)",
+        "color_description": "Cool, transparent blue-green; clear and slightly muted",
+        "opacity": "Transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Sandy beach and warm rock; complement to cool blues.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Titanium White (gouache)",
+        "brand_suggestion": "Holbein",
+        "note": "Opaque foam and wave highlights; critical for ocean sparkle in gouache.",
+        "generic_name": "PW6",
+        "common_name": "Titanium White (Titanium Dioxide)",
+        "color_description": "Brilliant, neutral white; highest opacity of all whites",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "night_nocturne",
+    "keywords": ["night", "nocturne", "dark", "moonlight", "Whistler", "deep", "shadow", "dusk", "evening"],
+    "name": "Nocturne",
+    "description": "Deep, limited palette for nighttime scenes with subtle luminosity in the darks.",
+    "colors": [
+      {
+        "name": "Indigo",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Rich, dark night blue; more interesting than black in shadow passages.",
+        "generic_name": "PB60 + PBk6 (mixture, most WC brands)",
+        "common_name": "Indanthrone Blue + Carbon Black",
+        "color_description": "Deep blue-black; dark blue with reddish and greenish shade variants",
+        "opacity": "Semi-opaque to opaque",
+        "light_fastness": "I (ASTM for PB60) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Prussian Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Deep cold shadow; mixes with umber for near-blacks with chromatic life.",
+        "generic_name": "PB27",
+        "common_name": "Prussian Blue (Berlin Blue / Milori Blue)",
+        "color_description": "Deep blue with greenish undertone; highly staining",
+        "opacity": "Semi-opaque (staining, good tinting strength)",
+        "light_fastness": "I (ASTM oil, acryl. & WC) / BWS 7-8;5-6;3-4 — excellent"
+      },
+      {
+        "name": "Dioxazine Violet",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Atmospheric purple in the darkest darks; use sparingly as an accent.",
+        "generic_name": "PV23",
+        "common_name": "Dioxazine Violet (Carbazole Dioxazine)",
+        "color_description": "Very deep blue-violet; extremely staining",
+        "opacity": "Semi-transparent to semi-opaque (very staining)",
+        "light_fastness": "II (ASTM WC) / BWS 8;7-8;7-8 — very good to excellent"
+      },
+      {
+        "name": "Yellow Ochre",
+        "brand_suggestion": "Schmincke",
+        "note": "Warm artificial light source — window glow, streetlamps, candlelight.",
+        "generic_name": "PY43",
+        "common_name": "Natural Yellow Iron Oxide",
+        "color_description": "Yellow to golden ochre; warm, earthy yellow",
+        "opacity": "Semi-transparent to semi-opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Chinese White (gouache)",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Moon and star highlights; a soft white that doesn't overpower the darks.",
+        "generic_name": "PW4",
+        "common_name": "Zinc Oxide White (Zinc White / Chinese White)",
+        "color_description": "Soft, cool white; less overpowering than titanium white",
+        "opacity": "Semi-transparent to opaque (varies with dilution)",
+        "light_fastness": "I (NR by ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "fauve_saturated",
+    "keywords": ["Fauvism", "Fauvist", "Matisse", "saturated", "unrealistic color", "wild", "pure color"],
+    "name": "Fauvist",
+    "description": "Unrealistically saturated palette where color is freed from descriptive duty.",
+    "colors": [
+      {
+        "name": "Cadmium Red Medium",
+        "brand_suggestion": "Holbein",
+        "note": "Blazing warm red; use flat and unmodulated for maximum Fauvist impact.",
+        "generic_name": "PR108",
+        "common_name": "Cadmium Red (Cadmium Sulfoselenide)",
+        "color_description": "Warm orange-red to deep red; opaque and intense",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Phthalo Green (Blue Shade)",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Aggressive, intense green; use where shadows would conventionally be.",
+        "generic_name": "PG7",
+        "common_name": "Phthalocyanine Green BS (Chlorinated Copper Phthalocyanine)",
+        "color_description": "Intense blue-green; extremely strong tinting strength",
+        "opacity": "Transparent (very staining)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Cadmium Yellow",
+        "brand_suggestion": "Holbein",
+        "note": "Pure saturated yellow for light passages and backgrounds.",
+        "generic_name": "PY35",
+        "common_name": "Cadmium Yellow (Cadmium Sulfide)",
+        "color_description": "Warm yellow to yellow-orange; opaque and intense",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Cobalt Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Clean mid-blue; complements the reds and oranges in pure color contrasts.",
+        "generic_name": "PB28",
+        "common_name": "Cobalt Blue (Cobalt Aluminate)",
+        "color_description": "Greenish to mid-shade blue",
+        "opacity": "Semi-transparent (medium staining, fair tinting strength)",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Quinacridone Magenta",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Hot pink passages; used where purple or pink shadows might occur.",
+        "generic_name": "PR202",
+        "common_name": "Quinacridone Crimson (DS); PR122 Quinacridone Magenta (HO)",
+        "color_description": "Deep bluish to reddish magenta; transparent and intensely staining",
+        "opacity": "Transparent",
+        "light_fastness": "A / BWS 7-8;7;7 — excellent in oils & acrylics; very good in watercolor"
+      }
+    ]
+  },
+  {
+    "id": "romantic_soft",
+    "keywords": ["romantic", "soft", "dreamy", "pastel", "feminine", "delicate", "Fragonard", "Boucher"],
+    "name": "Romantic Soft",
+    "description": "Soft, pastel-leaning palette with powdery warmth for dreamy, romantic subjects.",
+    "colors": [
+      {
+        "name": "Rose Madder Genuine",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Delicate, granulating pink; unpredictable and beautiful for soft romantic passages.",
+        "generic_name": "NR9",
+        "common_name": "Natural Madder / Rose Madder (from Rubia tinctorum root)",
+        "color_description": "Delicate rose-pink; naturally granulating and slightly unpredictable",
+        "opacity": "Semi-transparent",
+        "light_fastness": "III (ASTM WC) — fair; known to fade; use only for expressive, not archival work"
+      },
+      {
+        "name": "Cobalt Violet",
+        "brand_suggestion": "Schmincke",
+        "note": "Powdery lavender; granulates into gorgeous soft texture.",
+        "generic_name": "PV14",
+        "common_name": "Cobalt Violet (Cobaltous Phosphate)",
+        "color_description": "Light reddish to deep dark blue-violet; granulating and powdery",
+        "opacity": "Transparent",
+        "light_fastness": "I (ASTM oil & WC) — excellent; low tinting strength"
+      },
+      {
+        "name": "Naples Yellow",
+        "brand_suggestion": "Holbein",
+        "note": "Warm, creamy opaque yellow; softens and unifies the palette.",
+        "generic_name": "PY41",
+        "common_name": "Naples Yellow (Lead Antimoniate / Antimony Yellow)",
+        "color_description": "Pale warm creamy yellow; soft and opaque",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent; note lead content — handle with care"
+      },
+      {
+        "name": "Cerulean Blue",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Pale, hazy sky blue; dilute heavily for the most delicate passages.",
+        "generic_name": "PB35",
+        "common_name": "Cerulean Blue (Cobalt Tin Oxide)",
+        "color_description": "Light mid to greenish blue with a grayish cast; naturally granulating",
+        "opacity": "Transparent (lightly staining, weak tinting)",
+        "light_fastness": "I (NR by ASTM, BWS 8;8;8) — excellent"
+      },
+      {
+        "name": "Titanium White (gouache)",
+        "brand_suggestion": "Holbein",
+        "note": "For tinting transparent colors toward pastel; the essential softener.",
+        "generic_name": "PW6",
+        "common_name": "Titanium White (Titanium Dioxide)",
+        "color_description": "Brilliant, neutral white; highest opacity of all whites",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "gothic_dark",
+    "keywords": ["gothic", "dark", "dramatic", "mysterious", "medieval", "Symbolist", "deep shadow"],
+    "name": "Gothic Dark",
+    "description": "Dark, chromatic palette with jewel-like accents emerging from deep shadow.",
+    "colors": [
+      {
+        "name": "Indigo",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Primary shadow mass; deep and chromatic rather than dead black.",
+        "generic_name": "PB60 + PBk6 (mixture, most WC brands)",
+        "common_name": "Indanthrone Blue + Carbon Black",
+        "color_description": "Deep blue-black; dark blue with chromatic life",
+        "opacity": "Semi-opaque to opaque",
+        "light_fastness": "I (ASTM for PB60) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Alizarin Crimson",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Blood red accent in the darks; use as a stain in shadow passages.",
+        "generic_name": "PR83",
+        "common_name": "Alizarin Crimson (Alizarin Madder / Synthetic Madder Lake)",
+        "color_description": "Deep bluish red; transparent and staining",
+        "opacity": "Transparent",
+        "light_fastness": "III–IV (ASTM WC) — poor to fair; consider PR206 or PV19 as alternatives"
+      },
+      {
+        "name": "Dioxazine Violet",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Dark violet for the deepest passages; granulates into atmospheric texture.",
+        "generic_name": "PV23",
+        "common_name": "Dioxazine Violet (Carbazole Dioxazine)",
+        "color_description": "Very deep blue-violet; extremely staining with excellent tinting strength",
+        "opacity": "Semi-transparent to semi-opaque (very staining)",
+        "light_fastness": "II (ASTM WC) / BWS 8;7-8;7-8 — very good to excellent"
+      },
+      {
+        "name": "Phthalo Green (Blue Shade)",
+        "brand_suggestion": "Daniel Smith",
+        "note": "A single eerie green accent; used sparingly for luminous tension in the dark.",
+        "generic_name": "PG7",
+        "common_name": "Phthalocyanine Green BS (Chlorinated Copper Phthalocyanine)",
+        "color_description": "Intense blue-green; extremely staining",
+        "opacity": "Transparent (very staining)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Quinacridone Gold",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Warm candlelit or lantern glow against the dominant darks.",
+        "generic_name": "PO49",
+        "common_name": "Quinacridone Gold (Quinacridone-Quinacridinequinone mixed crystal)",
+        "color_description": "Transparent golden orange-yellow; warm and luminous",
+        "opacity": "Transparent",
+        "light_fastness": "A (excellent) — excellent"
+      }
+    ]
+  },
+  {
+    "id": "plein_air_fresh",
+    "keywords": ["plein air", "outdoor", "fresh", "direct", "spontaneous", "en plein air", "alla prima"],
+    "name": "Plein Air Fresh",
+    "description": "Versatile, direct palette for outdoor painting sessions that works across subjects.",
+    "colors": [
+      {
+        "name": "French Ultramarine",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Sky, shadow, and mixing workhorse; granulates for natural texture.",
+        "generic_name": "PB29",
+        "common_name": "Ultramarine Blue (French Ultramarine)",
+        "color_description": "Warm, reddish blue; granulating with a violet bias",
+        "opacity": "Transparent (granulating)",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Burnt Sienna",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Earth and warm shadow; mixes with ultramarine for a full neutral range.",
+        "generic_name": "PBr7",
+        "common_name": "Brown Iron Oxide (calcined)",
+        "color_description": "Warm red-brown to reddish orange",
+        "opacity": "Semi-transparent to transparent",
+        "light_fastness": "I (ASTM) / BWS 8;8;8 — excellent"
+      },
+      {
+        "name": "Hansa Yellow Medium",
+        "brand_suggestion": "Daniel Smith",
+        "note": "Semi-transparent yellow for sunlit greens and warm light passages.",
+        "generic_name": "PY73",
+        "common_name": "Arylide Yellow GX (Hansa Yellow Medium)",
+        "color_description": "Medium warm yellow; slightly more orange-leaning than Hansa Yellow Light",
+        "opacity": "Transparent",
+        "light_fastness": "II–III (ASTM WC) — good; verify brand"
+      },
+      {
+        "name": "Sap Green",
+        "brand_suggestion": "Winsor & Newton",
+        "note": "Ready-mixed foliage base; convenient for fast outdoor sessions.",
+        "generic_name": "PG7 + PY3 or PG36 + PY150 (mixture, varies by brand)",
+        "common_name": "Phthalocyanine Green + Hansa or Nickel Azo Yellow",
+        "color_description": "Natural mid-green; exact hue varies by brand",
+        "opacity": "Semi-transparent",
+        "light_fastness": "I (ASTM) — excellent"
+      },
+      {
+        "name": "Cadmium Red Light",
+        "brand_suggestion": "Holbein",
+        "note": "Warm red-orange for figures, rooftops, and warm focal accents.",
+        "generic_name": "PR108",
+        "common_name": "Cadmium Red (Cadmium Sulfoselenide — lighter shade)",
+        "color_description": "Warm orange-red; lighter and more orange than cadmium red medium",
+        "opacity": "Opaque",
+        "light_fastness": "I (ASTM) — excellent"
+      }
+    ]
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "wet_on_wet_blooming",
+    "name": "Wet-on-Wet Blooming",
+    "medium": "watercolor",
+    "keywords": ["atmospheric", "tonalism", "fog", "impressionist", "abstract", "moody", "lyrical", "nocturne"],
+    "sources": ["Jean Haines — Atmospheric Watercolours", "Lisa Solomon — A Field Guide to Color"],
+    "description": "Loading a wet brush with pigment and dropping or touching it into a still-wet wash, causing the color to bloom outward in organic, unpredictable edges. Jean Haines calls this 'magical watercolour flow' and treats the blooms themselves as the finished mark, not a mistake.",
+    "steps": [
+      "Lay a generous, even wash of diluted color across your paper. Work quickly and keep it uniformly wet.",
+      "While the wash is still shiny wet, load a second color — deeper or contrasting — onto your brush.",
+      "Touch the tip of the loaded brush to the wet surface without dragging. Let the pigment find its own path.",
+      "Tilt the board slightly to encourage flow direction if desired, or leave flat for symmetrical blooms.",
+      "Do not touch the area again until completely dry — interference at the damp stage creates muddy hard lines."
+    ],
+    "tips": "The wetter the paper, the softer and further the bloom spreads. A near-dry paper gives harder cauliflower edges. Both are useful. Payne's Grey into Burnt Sienna gives beautiful fog-and-warmth tonalist blooms."
+  },
+  {
+    "id": "granulation_texture",
+    "name": "Granulation Wash",
+    "medium": "watercolor",
+    "keywords": ["atmospheric", "tonalism", "coastal", "Nordic", "granite", "stone", "landscape", "texture"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Lisa Solomon — A Field Guide to Color"],
+    "description": "Exploiting granulating pigments (those that settle into the tooth of the paper in visible particles) to create natural texture in a single wash. Particularly useful for stone, sky, water, and fog. Works best on rough or cold-press paper with generous water.",
+    "steps": [
+      "Choose granulating pigments: Ultramarine Blue, Cobalt Blue, Cerulean Blue, Burnt Sienna, Raw Umber, Indanthrone Blue, and Ultramarine Violet are all known granulators.",
+      "Mix a wash that is more water-heavy than usual — thin enough that the pigment needs to travel to settle.",
+      "Apply to rough or cold-press paper in a generous, flowing stroke. Don't scrub.",
+      "Tilt the board to let pigment flow into paper valleys. It will deposit visibly in the grain.",
+      "Let dry completely without interference. The texture emerges as the wash dries."
+    ],
+    "tips": "Mixing two granulating pigments (e.g., Ultramarine + Burnt Sienna) creates a natural, self-separating granulation that suggests stone or moving water. Lisa Solomon's exercises on diluting colors to their extremes help you discover how much water is needed for granulation to emerge."
+  },
+  {
+    "id": "dry_brush",
+    "name": "Dry Brush",
+    "medium": "both",
+    "keywords": ["expressionist", "plein air", "texture", "bold", "landscape", "grass", "wood", "rough", "Fauvist"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Ruth Wilshaw — Creative Gouache"],
+    "description": "Dragging a brush loaded with paint (but minimal water) quickly across dry paper or a dry paint surface, so the pigment skips across the tooth of the paper, leaving a broken, textured mark. In gouache, this requires finding what Ruth Wilshaw calls 'perfect consistency' — thick enough not to spread, wet enough not to skip entirely.",
+    "steps": [
+      "Load your brush with pigment, then wipe most of the moisture off on a paper towel or the palette edge.",
+      "Test the dryness on scrap paper: you want skipping, broken coverage, not a solid stroke.",
+      "Drag the brush quickly and lightly across dry paper at a low angle, barely pressing.",
+      "In gouache: use paint at a toothpaste-like consistency, applied quickly over a fully dried first layer.",
+      "Build intensity by repeating strokes in the same direction rather than scrubbing back and forth."
+    ],
+    "tips": "In watercolor, dry brush over a dried granulating wash creates the illusion of rough stone or tree bark. In gouache, white dry brushed over a dark dried layer suggests moonlight on grass or highlights on fabric (Ruth Wilshaw's technique for light catching raised surfaces)."
+  },
+  {
+    "id": "glazing_transparent_layers",
+    "name": "Glazing (Transparent Layering)",
+    "medium": "both",
+    "keywords": ["jewel", "impressionist", "botanical", "luminous", "atmospheric", "depth", "glazing"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Ruth Wilshaw — Creative Gouache"],
+    "description": "Applying a very diluted, transparent wash of color over a completely dried layer to shift the color, add depth, or unify a passage without covering the underlayer. In watercolor this is the natural mode of working. In gouache, it requires diluting significantly more than usual and accepting the wet-to-dry value shift.",
+    "steps": [
+      "Wait for the underlayer to dry completely — even if it looks dry, give it an extra minute.",
+      "Mix a highly diluted wash of the glaze color. It should be nearly transparent on the palette.",
+      "Apply in a single confident pass across the area — no scrubbing, which lifts the underlayer.",
+      "In gouache: test your glaze dilution on a scrap. Gouache shifts lighter as it dries; glaze color may appear too strong while wet.",
+      "Build depth by repeating glazes after each is fully dry, not rushing wet-over-wet."
+    ],
+    "tips": "Tom Hoffmann describes glazing as a way to adjust a passage without repainting. A warm glaze (diluted Quinacridone Gold) over a cool grey creates luminous shadow. Ruth Wilshaw notes that in gouache, underdiluted glazes will lift and muddy — more water than feels right is usually correct."
+  },
+  {
+    "id": "lifting",
+    "name": "Lifting (Light Recovery)",
+    "medium": "watercolor",
+    "keywords": ["nocturne", "botanical", "fog", "light", "highlights", "corrections", "impressionist"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Jean Haines — Atmospheric Watercolours"],
+    "description": "Removing wet or damp pigment from the paper surface using a clean damp brush, a dry brush, a paper towel, or a sponge to reveal lighter values or the white of the paper. Unlike masking fluid, lifting is responsive and can be done mid-painting to recover light areas.",
+    "steps": [
+      "While paint is still wet: press a dry brush tip or a folded paper towel onto the area to absorb pigment. Dab, don't drag.",
+      "While paint is slightly damp: use a clean damp brush and gently stroke — the pigment lifts into the wet bristles.",
+      "On dried paint: re-wet a small area with a clean damp brush, wait 10–15 seconds, then dab gently with a tissue or lift with a clean brush.",
+      "Use a stiff, damp brush (like a flat hog bristle) for larger areas; a fine round for precise light lines.",
+      "Do not scrub — it damages paper fibers and creates rough patches that catch pigment in later layers."
+    ],
+    "tips": "Non-staining pigments (Cerulean Blue, Ultramarine Blue, Burnt Sienna) lift more cleanly than staining ones (Phthalo Blue, Quinacridone Magenta). Jean Haines uses deliberate wet lifting to pull sunburst rays and figure edges from wet washes — the 'magical appearance' effect in her atmospheric work."
+  },
+  {
+    "id": "negative_painting",
+    "name": "Negative Painting",
+    "medium": "watercolor",
+    "keywords": ["botanical", "forest", "impressionist", "Pacific Northwest", "foliage", "depth"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach"],
+    "description": "Painting the space around a subject rather than the subject itself, using successive darker layers to push lighter shapes forward. Watercolor's transparency makes this especially powerful: each darker layer defines a new set of lighter shapes that appear to glow from beneath.",
+    "steps": [
+      "In the first (lightest) wash, reserve the palest, most forward shapes by painting around them.",
+      "Let dry completely. In the second layer, paint slightly darker values around the next set of shapes — midground foliage, for example.",
+      "Let dry. In the third layer, the darkest values define the deepest shadows and most recessed spaces.",
+      "Each successive layer creates the illusion that the lighter shapes from previous layers are lit from within.",
+      "Work from light to dark, never the reverse — you cannot paint a light shape on top of a dark one in pure watercolor."
+    ],
+    "tips": "Tom Hoffmann teaches this as a way to construct depth without drawing every leaf. The effect is most striking with botanical subjects and forest interiors. The technique rewards patience: rushing a still-wet layer creates muddy, unreadable shapes."
+  },
+  {
+    "id": "lost_and_found_edges",
+    "name": "Lost and Found Edges",
+    "medium": "both",
+    "keywords": ["impressionist", "atmospheric", "portrait", "figure", "seascape", "soft", "loose", "moody"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Jean Haines — Atmospheric Watercolours"],
+    "description": "Deliberately varying between hard edges (wet paint on dry surface — crisp, defined) and soft edges (wet paint on wet surface — dissolved, atmospheric) within a single passage. Tom Hoffmann teaches this as the primary tool for guiding the viewer's eye and creating the illusion of depth and atmosphere.",
+    "steps": [
+      "Establish where your hardest, most defined edges should be — usually the main focal area or light/dark contrast points.",
+      "For a hard edge: apply wet paint to a dry surface and let it stand without softening.",
+      "For a soft edge: while the first area is still wet, run a clean damp brush along the edge you want to dissolve, then let it sit.",
+      "Alternatively, pre-wet only part of a passage so the wet-into-wet side blooms softly while the dry side stays sharp.",
+      "In gouache: soft edges require fast working before the surface dries; hard edges are naturally achieved on dry paint."
+    ],
+    "tips": "Jean Haines paints many of her subjects — faces, animals, flowers — as emerging from wet washes, with only one or two hard edges that define the form. Everything else is lost into atmosphere. Tom Hoffmann: 'Lost edges suggest that objects share the same value or are in the same atmospheric plane.'"
+  },
+  {
+    "id": "opaque_layering_gouache",
+    "name": "Opaque Layering (Gouache)",
+    "medium": "gouache",
+    "keywords": ["expressionist", "Fauvist", "bold", "graphic", "plein air", "illustration", "opaque"],
+    "sources": ["Ruth Wilshaw — Creative Gouache"],
+    "description": "Building up fully opaque, flat layers of gouache from dark to light — the reverse of watercolor practice. Because gouache is opaque, light colors can go over dark ones. Ruth Wilshaw emphasizes finding the right paint-to-water ratio (like soft toothpaste) as the key to clean, non-lifting layers.",
+    "steps": [
+      "Establish a mid-dark or dark underpainting first, blocking in the largest shadow shapes.",
+      "Let dry completely (gouache dries fast but re-wets easily — be patient).",
+      "Apply mid-tones over the darks as needed. At this stage, you are working more like oil painting — light over dark is possible.",
+      "Add your lightest, most opaque colors last: highlights, bright accents, fine details.",
+      "Mix paint to Ruth Wilshaw's 'perfect consistency': thick enough to stay put, fluid enough to flow from the brush. Too much water lifts the underlayer; too little paint drags."
+    ],
+    "tips": "The wet-to-dry value shift is gouache's defining challenge: colors lighten noticeably as they dry. Ruth Wilshaw advises testing every color mix on scrap paper and letting it dry before applying to the painting. Mix slightly darker than you think you need."
+  },
+  {
+    "id": "color_mixing_dilution_series",
+    "name": "Color Mixing & Dilution Series",
+    "medium": "both",
+    "keywords": ["color theory", "palette building", "tints", "shades", "mixing", "personal palette"],
+    "sources": ["Lisa Solomon — A Field Guide to Color"],
+    "description": "Lisa Solomon's core exercise from A Field Guide to Color: making as many variations of one color as possible by diluting, mixing with neighboring hues, or adding white (gouache) — then naming every result. The act of naming ('honeydew green', 'avocado green', 'mint ice cream') builds a personal color vocabulary and teaches intuitive mixing.",
+    "steps": [
+      "Choose one paint color and mix a full-strength puddle on your palette.",
+      "Make a series of swatches by diluting progressively — the lightest should be barely a hint of color.",
+      "From the full-strength color, mix adjacent colors: add a warm neighbor (e.g., add Yellow Ochre to Payne's Grey), then a cool one. Swatch each.",
+      "In gouache: also mix with Titanium White in small increments to create a tint series.",
+      "Name each swatch with a personal, descriptive name — not 'light blue' but 'winter milk' or 'old bathtub'. Write it directly under the swatch."
+    ],
+    "tips": "Solomon encourages making at least 12 variations of a single color before moving on. This develops color memory and confidence when mixing on the fly. Do this exercise at the start of any session with an unfamiliar pigment."
+  },
+  {
+    "id": "color_meditation_marks",
+    "name": "Color Meditation Marks",
+    "medium": "both",
+    "keywords": ["abstract", "lyrical", "marks", "gestural", "warm-up", "intuitive", "pattern"],
+    "sources": ["Lisa Solomon — A Field Guide to Color"],
+    "description": "Lisa Solomon's color meditation practice: choosing one or two shapes and repeating them across the page, focusing only on color and the movement of the paint, not on making a picture. The repetition becomes meditative and reveals how colors interact, how the medium moves, and what your instincts reach for.",
+    "steps": [
+      "Choose a simple shape: a dot, a line, a small leaf, a circle. Nothing complex.",
+      "Choose one or two colors that feel right for the session — don't overthink it.",
+      "Repeat the shape across the page, varying only the color or the dilution. Don't plan the placement.",
+      "Notice: how does the paint behave when wet? When it dries? Where do you keep reaching for the same color?",
+      "Work for 5–15 minutes without stopping to evaluate. The product is secondary to the process."
+    ],
+    "tips": "Solomon uses this as both a warm-up and a stand-alone practice. It works with watercolor (for exploring granulation and bloom) or gouache (for exploring opacity and coverage). The dots or marks can become a finished piece or be torn out and discarded. Either is fine."
+  },
+  {
+    "id": "backrun_bloom",
+    "name": "Backrun (Cauliflower Bloom)",
+    "medium": "watercolor",
+    "keywords": ["atmospheric", "abstract", "botanical", "texture", "organic", "expressive"],
+    "sources": ["Jean Haines — Atmospheric Watercolours"],
+    "description": "Intentionally creating a backrun by adding wetter paint or water into a drying (but not fully dry) wash. The wetter liquid pushes the drying pigment outward, creating a cauliflower-shaped bloom with a hard, textured edge. Jean Haines treats this as a feature, not a flaw, using it for organic textures, flowers, foliage, and abstract passages.",
+    "steps": [
+      "Apply a wash of color and wait until the surface sheen begins to go from glossy to matte — the 'damp' stage.",
+      "Load a brush with clear water (or a significantly wetter, lighter color) and touch it to the damp surface.",
+      "The wetter liquid will push the drying pigment outward as it spreads, forming a hard, irregular outer edge.",
+      "For large blooms: use a large wet brush and touch multiple spots at once.",
+      "For controlled backruns (petals, leaves): use a pointed brush and apply the wetter touch precisely at the edge of the shape you want."
+    ],
+    "tips": "Timing is critical: too wet a surface = the new mark just blends in with no bloom. Too dry = hard edge but no spreading. The short window when the wash is losing its sheen but still slightly wet is the sweet spot. Jean Haines deliberately uses Quinacridone colors for vivid blooms because they remain transparent even when re-wet."
+  },
+  {
+    "id": "wet_on_dry_flat_wash",
+    "name": "Flat Wash",
+    "medium": "watercolor",
+    "keywords": ["minimalist", "Japanese", "background", "sky", "color field", "Nordic", "foundation"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach", "Lisa Solomon — A Field Guide to Color"],
+    "description": "Laying a uniform, even wash of single diluted color across a large area, maintaining consistent color and value throughout. Tom Hoffmann describes this as the foundational skill of watercolor: mastering it means mastering wetness control.",
+    "steps": [
+      "Mix a generous puddle of color — far more paint than you think you need. Running out mid-wash creates tide marks.",
+      "Tilt the board at a slight angle (15–20 degrees). Gravity helps each stroke flow into the next.",
+      "Load the brush fully. Apply the first stroke horizontally across the top of the area.",
+      "Pick up the bead of liquid that collects at the bottom of the stroke with the next stroke, pulling it across and down. Keep the bead moving.",
+      "At the bottom of the area, use a dry brush to absorb the final bead — do not let it dry on its own or it will form a hard line."
+    ],
+    "tips": "A flat wash requires unwavering speed and decisiveness. Stopping to add more paint mid-wash creates bloom marks. Lisa Solomon's dilution exercises teach you exactly how much water gives you the tonal value you want — pre-test on scrap paper before committing to the painting."
+  },
+  {
+    "id": "scumbling",
+    "name": "Scumbling",
+    "medium": "gouache",
+    "keywords": ["atmospheric", "texture", "mist", "fog", "romantic", "soft", "diffused", "light"],
+    "sources": ["Ruth Wilshaw — Creative Gouache"],
+    "description": "Applying a thin, broken layer of opaque gouache over a dry, darker layer using a dry, splayed brush. The broken application allows the underlayer to show through in places, creating a hazy, diffused appearance that suggests mist, soft light on fabric, or subtle texture. Ruth Wilshaw distinguishes it from dry brush by intent: scumbling is for atmospheric softness, dry brush for texture.",
+    "steps": [
+      "Start with a fully dry, darker underlayer — the contrast between this layer and the scumble creates the effect.",
+      "Load a flat or fan brush with light-toned gouache at a creamy consistency. Wipe off most of it on a paper towel.",
+      "Drag or lightly tap the near-dry brush across the surface in random directions — you want broken, not solid, coverage.",
+      "Build the luminosity by repeating multiple light passes rather than one heavy one.",
+      "The underlayer should remain visible in places, giving the surface a veiled, glowing quality."
+    ],
+    "tips": "White or pale warm gouache scumbled over a deep blue or violet dried layer creates a convincing moonlit fog or the inner glow of fabric in candlelight. Ruth Wilshaw uses this for landscape backgrounds and soft-focus effects that contrast with sharp foreground details."
+  },
+  {
+    "id": "value_study_wash",
+    "name": "Value Scale Study",
+    "medium": "both",
+    "keywords": ["tonalism", "plein air", "fundamentals", "composition", "nocturne", "shadow", "form"],
+    "sources": ["Tom Hoffmann — Watercolor Painting: A Comprehensive Approach"],
+    "description": "Before painting, creating a small monochromatic value study using one color diluted in 5–7 graduated steps from near-white to near-black. Tom Hoffmann teaches this as the single most important preparatory practice, arguing that most watercolor failures come from poor value planning, not poor color choices.",
+    "steps": [
+      "Choose a single earth color or neutral (Raw Umber or Payne's Grey work well for both WC and gouache).",
+      "Mix 5–7 small puddles, ranging from very dilute (near-white) to near full-strength (near-black).",
+      "Make a row of swatches showing the full range. Let dry — the dried value is the one that matters.",
+      "Using only these values, sketch the major shapes of your planned composition in the appropriate value. No color yet.",
+      "Check: is there a full range from light to dark? Is the darkest dark reserved for the main focal area? If yes, proceed to color."
+    ],
+    "tips": "Tom Hoffmann: 'Color is the most seductive element and the last thing to consider.' He argues that fixing a painting with color adjustments is far harder than building on a strong value foundation. A 10-minute value study saves hours of frustration."
+  },
+  {
+    "id": "tint_mixing_gouache",
+    "name": "Tinting with White (Gouache)",
+    "medium": "gouache",
+    "keywords": ["romantic", "Nordic", "pastel", "soft", "dreamy", "snow", "light", "illustration"],
+    "sources": ["Ruth Wilshaw — Creative Gouache", "Lisa Solomon — A Field Guide to Color"],
+    "description": "Mixing a chosen hue progressively with Titanium or Chinese White gouache to create a full tint sequence from the pure color down to a barely-there pastel. In gouache this is unique and powerful because the white is truly opaque — it physically covers rather than dilutes, creating a range unavailable in transparent watercolor.",
+    "steps": [
+      "Start with a pure, full-strength color on the palette.",
+      "Add a tiny amount of white and mix thoroughly. Swatch. Note the value shift — gouache lightens significantly when dried.",
+      "Continue adding white in increments, swatching each mix on the paper you will use. Let each swatch dry before judging.",
+      "At the palest end, the tint should be barely distinguishable from white — a whisper of color.",
+      "Apply the tint sequence to your painting from pure color in shadow areas, progressively lighter toward the light source."
+    ],
+    "tips": "Lisa Solomon's A Field Guide to Color includes exercises on tint sequences that are directly applicable here. Ruth Wilshaw's tip: Chinese White (PW4) gives softer, slightly cooler tints than Titanium White (PW6), which is brighter and more opaque — choose based on the mood of the work."
+  },
+  {
+    "id": "gamut_mapping",
+    "name": "Gamut Mapping",
+    "medium": "both",
+    "keywords": ["color harmony", "limited palette", "mood", "atmospheric", "plein air", "tonalism", "impressionist", "color scripting"],
+    "sources": ["James Gurney — Color and Light: A Guide for the Realist Painter"],
+    "description": "Before mixing a single color, choosing a deliberate subset of the full color wheel — a 'gamut' — and committing to stay inside it for the entire painting. Gurney describes this as overlaying a mask (triangle, diamond, or wedge shape) over the color wheel to define your subjective primaries. Every color mixed in the painting must fall within that shape. The result is an inherent color harmony that can't be achieved by mixing freely from all available pigments.",
+    "steps": [
+      "Before painting, decide the emotional temperature of the piece: warm-dominant, cool-dominant, atmospheric (analogous), or complementary tension.",
+      "Choose a gamut shape on the color wheel: a narrow wedge for moody/analogous harmony, a long diamond for complementary contrast, or a triangle for a classic three-primary feel.",
+      "Identify your 'subjective primaries' — the colors at the corners or endpoints of your shape. These become your palette. In watercolor, these might be 2–3 specific tube colors.",
+      "Mix a small value swatch of each subjective primary at 3–4 dilution steps (for watercolor) or 3–4 value mixes with white/water (for gouache). These are your 'color strings.'",
+      "Paint using only those pre-made strings and their combinations. If you reach for a tube color outside the gamut, stop — find a way to mix it from within the gamut instead.",
+      "To shift the mood of the painting, rotate the entire gamut shape around the wheel (e.g., shift a warm gamut to a cool one by sliding the triangle to the blue side)."
+    ],
+    "tips": "Gurney's key insight: a painting feels harmonious not because the colors are 'correct' but because they all belong to the same subjective universe. Watercolor naturally suits this technique — Cobalt Blue, Burnt Sienna, and Yellow Ochre form a warm-neutral complementary gamut that reads as sunlight on earth. Payne's Grey, Quinacridone Rose, and Raw Umber make a cool, shadowy, lyrical gamut for nocturnes."
+  },
+  {
+    "id": "premixing_color_strings",
+    "name": "Premixing Color Strings",
+    "medium": "both",
+    "keywords": ["color harmony", "plein air", "limited palette", "value", "efficiency", "form", "tonalism", "alla prima"],
+    "sources": ["James Gurney — Color and Light: A Guide for the Realist Painter"],
+    "description": "Before painting, mixing a small 'string' of 3–5 values for each primary color in your chosen gamut — from light to dark — and keeping those pools ready on the palette. Rather than mixing every color from scratch mid-painting, you draw from these pre-established strings and combine them. Gurney credits the method to Art Students League instructor Frank Reilly and considers it essential for working quickly from life or from imagination.",
+    "steps": [
+      "Decide on your gamut (see Gamut Mapping). Identify 2–3 subjective primaries — the principal hues in your composition.",
+      "For watercolor: mix 3–4 wells of each hue at different dilutions: full-strength, half-diluted, quarter-diluted, and a near-clear wash. Label or arrange the wells light to dark.",
+      "For gouache: mix 3–4 piles of each hue on the palette ranging from full-strength to extended with white or a lighter neutral. Let each string sit in its own zone of the palette.",
+      "If the painting has strong warm/cool contrast, mix a warm string AND a cool string — for example, warm Raw Sienna + cool Cobalt Blue as two separate light-to-dark scales.",
+      "Paint by drawing from the pre-mixed strings. To lighten: use a more diluted pool (WC) or a whiter pile (gouache). To shift temperature: lean toward the warm or cool string. Avoid reaching for raw tube colors mid-session.",
+      "When a string runs out, remix in place — resist switching to a different brand or hue partway through, which can break color harmony."
+    ],
+    "tips": "Gurney specifically calls out watercolor in his blog: 'You can premix three or four batches of watercolor in palette wells… controlled in terms of hue and chroma. The value of each mixture can then be raised by adding water.' This is how Turner and David Curtis achieved tonal unity working quickly outdoors. The method also prevents the common habit of constantly reaching for Cadmium Yellow or Ultramarine out of reflex rather than intention."
+  },
+  {
+    "id": "shadow_temperature_planes",
+    "name": "Warm/Cool Shadow Planes",
+    "medium": "both",
+    "keywords": ["sunlight", "realism", "form", "shadow", "atmospheric", "plein air", "tonalism", "impressionist", "luminous"],
+    "sources": ["James Gurney — Color and Light: A Guide for the Realist Painter"],
+    "description": "Painting the color temperature of shadows not as a flat, uniform dark, but as a response to the light sources illuminating the shadow zone. Gurney's rule, drawn from Sorolla and the academic tradition: in outdoor sunlight, upward-facing planes in shadow receive more sky light and read cool, while downward-facing planes in shadow receive more reflected ground light and read warm. The value between these planes can be nearly identical — the shift is in temperature, not darkness.",
+    "steps": [
+      "Before mixing any shadow color, identify all the light sources affecting the shadow zone: sky (typically cool blue), ground bounce (typically warm tan/yellow), and any nearby colored objects.",
+      "Mix your shadow base as a neutral dark — Payne's Grey + a small touch of the local color works well in watercolor.",
+      "Tilt that shadow base cooler (add Cerulean or Cobalt Blue) for areas of the shadow that face upward toward the sky.",
+      "Tilt it warmer (add Raw Sienna, Yellow Ochre, or Burnt Umber) for areas of the shadow that face downward toward the illuminated ground.",
+      "Paint both temperatures at nearly the same value — do not lighten the warm version or darken the cool. The shift is lateral (hue/temperature), not vertical (value).",
+      "Leave a sliver of the paper or initial wash visible at the transition between warm and cool shadow planes to suggest the ambient light wrapping around the form."
+    ],
+    "tips": "Gurney: 'The warm/cool shifts in the shadow planes can occur at nearly equal value, and it's often very effective to paint them that way.' In watercolor, the key is to pre-wet the shadow area and drop in the cool and warm temperatures while wet, letting them blend naturally. Trying to paint this over dry layers produces hard edges that look mechanical rather than luminous."
+  },
+  {
+    "id": "atmospheric_perspective_layering",
+    "name": "Atmospheric Perspective Layering",
+    "medium": "watercolor",
+    "keywords": ["landscape", "atmospheric", "fog", "distance", "realism", "plein air", "tonalism", "moody", "soft"],
+    "sources": ["James Gurney — Color and Light: A Guide for the Realist Painter"],
+    "description": "Systematically reducing value contrast, color saturation, and edge sharpness as elements recede into the distance, simulating the scattering effect of atmosphere. Gurney explains that dark values are affected first and most severely by distance — they lighten rapidly. White and very light values are affected last and may even shift slightly warmer before fading. The result: a painting's distance should feel lighter, less saturated, and softer-edged than its foreground.",
+    "steps": [
+      "Plan the painting in depth zones: foreground, midground, and background (or more zones for complex landscapes).",
+      "Mix a neutral 'atmosphere color' — slightly warm grey-blue works for overcast, warmer grey-violet for dusty late afternoon, cool grey-blue for clear sky days.",
+      "Paint the background first with high dilution, low saturation, and colors leaning toward the atmosphere color. Keep all darks in the distance lighter than any dark in the foreground.",
+      "As you move toward the foreground, increase saturation, deepen darks, sharpen edges, and allow local color to assert itself over atmosphere color.",
+      "In the foreground, your darkest darks, most saturated colors, and crispest edges should live. This contrast is what pulls the eye forward.",
+      "For misty or foggy scenes, Gurney's rule: 'The sun can't penetrate a deep fog layer, so light seems to come from all directions.' Eliminate cast shadows, reduce all contrast to near-middle values, and blur all edges across the fog zone."
+    ],
+    "tips": "Gurney notes that dark objects (dark trees, shadow shapes) are affected by atmosphere before light objects. A white house in the distance stays clearly visible long after a dark forest at the same distance has dissolved into the atmosphere's value. Paint the darks conservatively in distance — you can always add more, but removing a too-dark distant tree in watercolor means starting over."
+  },
+  {
+    "id": "two_value_grouping",
+    "name": "Two-Value Grouping",
+    "medium": "both",
+    "keywords": ["composition", "plein air", "tonalism", "simplification", "design", "gouache", "bold", "graphic"],
+    "sources": ["James Gurney — Color and Light: A Guide for the Realist Painter"],
+    "description": "Reducing an entire painting's tonal structure to two groups — lights and darks — before adding color or detail. Gurney demonstrates this approach in his gouache plein air practice, where he sorts every element into a light pile or a dark pile and refuses to let values drift into the muddy middle range. The result is a painting with strong graphic impact and clear readability even at a distance or in a thumbnail.",
+    "steps": [
+      "Do a rapid thumbnail in pencil or diluted ink, squinting at your subject and assigning each shape to either the light group or the dark group. Middle values go into whichever group they are closest to.",
+      "For your light group, identify 3 color notes: light-warm, light-neutral, light-cool. For your dark group, the same: dark-warm, dark-neutral, dark-cool. This gives you a palette of six notes total.",
+      "In watercolor: reserve whites and very light washes for the entire light group. Mix your darks as rich, varied deep values — but keep them consistently dark.",
+      "In gouache: premix the six color notes on your palette as described in the Premixing Color Strings technique. Draw from them without mixing new intermediate values.",
+      "Paint with commitment: place lights as lights and darks as darks. Resist adding 'halftones' or middle values unless a specific element demands it for clarity.",
+      "Step back and squint. The painting should read as a clear two-value pattern at arm's length. If the lights and darks are bleeding into each other, find the offending middle values and push them into one group or the other."
+    ],
+    "tips": "Gurney: 'This Spartan color universe yields a strong value statement and guards against the dullness that comes from painting everything in middle values.' In gouache this technique is especially natural because opaque pigments allow you to lay a decisive dark right next to a decisive light. In watercolor, plan the light group as reserved white paper plus pale washes — they must be protected from the start."
+  }
+]
