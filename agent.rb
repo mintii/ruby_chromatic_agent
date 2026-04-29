@@ -59,9 +59,11 @@ CHROMATIC_SYSTEM_PROMPT = <<~PROMPT
 PROMPT
 
 class ChromaticAgent
-  def initialize
+  attr_reader :messages
+
+  def initialize(messages: [])
     @client   = Anthropic::Client.new
-    @messages = []
+    @messages = messages
   end
 
   def chat(user_input)

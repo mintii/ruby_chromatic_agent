@@ -26,6 +26,10 @@ class SessionMemory
     @artists.empty? && @palettes.empty? && @techniques.empty? && @styles.empty?
   end
 
+  def to_h
+    { artists: @artists, palettes: @palettes, techniques: @techniques, styles: @styles }
+  end
+
   def reset!
     @artists    = []
     @palettes   = []
